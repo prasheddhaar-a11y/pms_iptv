@@ -5003,6 +5003,7 @@ function closeHistory() {
     const m = document.getElementById('history-modal');
     if (m) { m.style.display = 'none'; }
 }
+{% comment %} \\ switch tab function {% endcomment %}
 function switchTab(tab) {
     const tabs = ['checkout', 'upcoming'];
     tabs.forEach(t => {
